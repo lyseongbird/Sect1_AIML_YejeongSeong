@@ -1,6 +1,6 @@
 # Ballet Motion Classification (AIML Final Project)
 
-**성예정 / 20246178 — 인공지능과 머신러닝**
+**성예정 - 인공지능과 머신러닝**
 
 MediaPipe BlazePose 3D world landmarks를 이용하여 Plié, Port de Bras, Développé 세 가지 발레 기본 동작을 분류하는 PyTorch MLP 프로젝트입니다. 기존 제공 MLP를 기준으로 전처리, 관절 각도, Dropout, 좌표 정규화 및 해부학적 운동 특징을 비교합니다. 최종 모델은 `body_motion`입니다.
 
