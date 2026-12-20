@@ -1,0 +1,11 @@
+{
+  "variant": "joint_angles",
+  "best_epoch": 23,
+  "val_window_accuracy": 0.8588235294117647,
+  "val_window_macro_f1": 0.8267018006148441,
+  "val_clip_accuracy": 1.0,
+  "val_clip_macro_f1": 1.0,
+  "val_clip_nll": 0.14599271779900455,
+  "val_clips": 3,
+  "checkpoint": "checkpoints/joint_angles/best_mlp.pth"
+}

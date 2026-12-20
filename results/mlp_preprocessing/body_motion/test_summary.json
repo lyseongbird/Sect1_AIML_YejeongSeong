@@ -1,0 +1,9 @@
+{
+  "variant": "body_motion",
+  "evaluation": "diagnostic_on_previously_inspected_test",
+  "test_window_accuracy": 0.9767441860465116,
+  "test_window_macro_f1": 0.9285024154589371,
+  "test_clip_accuracy": 1.0,
+  "test_clip_macro_f1": 1.0,
+  "test_clips": 3
+}

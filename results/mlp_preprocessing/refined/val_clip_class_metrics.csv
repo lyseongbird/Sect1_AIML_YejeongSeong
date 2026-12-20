@@ -1,0 +1,4 @@
+﻿class,precision,recall,f1,support
+Plié,1.0,1.0,1.0,1
+Port de Bras,1.0,1.0,1.0,1
+Développé,1.0,1.0,1.0,1

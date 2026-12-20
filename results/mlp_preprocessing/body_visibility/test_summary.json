@@ -1,0 +1,9 @@
+{
+  "variant": "body_visibility",
+  "evaluation": "diagnostic_on_previously_inspected_test",
+  "test_window_accuracy": 0.627906976744186,
+  "test_window_macro_f1": 0.43160725127938243,
+  "test_clip_accuracy": 0.6666666666666666,
+  "test_clip_macro_f1": 0.5555555555555555,
+  "test_clips": 3
+}

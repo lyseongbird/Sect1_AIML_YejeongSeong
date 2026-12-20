@@ -1,0 +1,12 @@
+{
+  "model": "body_motion",
+  "evaluation": "external_unseen_self_recorded",
+  "source_recording_count": 1,
+  "clip_count": 3,
+  "classified_clips": 3,
+  "correct_clips": 3,
+  "clip_accuracy_all_attempts": 1.0,
+  "window_count": 77,
+  "window_accuracy": 0.961038961038961,
+  "notes": "One self-recorded session; windows overlap and are not independent. No retraining. Missing-frame gaps excluded from windows; failed clips counted incorrect."
+}

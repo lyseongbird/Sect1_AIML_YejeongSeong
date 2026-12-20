@@ -1,0 +1,44 @@
+﻿window_index,clip_id,source_video_id,main_class,subgroup,label_id,start_sec,end_sec_inclusive,predicted_class,correct,probability_Plié,probability_Port de Bras,probability_Développé
+0,PL_004_clip01,PL_004,Plié,Demi-Plié,0,0.0,0.9666666666666668,Plié,True,0.9592374,0.008963948,0.03179872
+1,PL_004_clip01,PL_004,Plié,Demi-Plié,0,0.5,1.4666666666666666,Plié,True,0.97511226,0.0026156337,0.022271996
+2,PL_004_clip01,PL_004,Plié,Demi-Plié,0,1.0,1.9666666666666663,Plié,True,0.98639363,0.0011927773,0.012413601
+3,PL_004_clip01,PL_004,Plié,Demi-Plié,0,1.5,2.466666666666667,Plié,True,0.9906143,0.00092066376,0.008465019
+4,PL_004_clip01,PL_004,Plié,Demi-Plié,0,2.0,2.966666666666667,Plié,True,0.9903742,0.0011291928,0.00849663
+5,PL_004_clip01,PL_004,Plié,Demi-Plié,0,2.5,3.466666666666667,Plié,True,0.98890215,0.0014239897,0.0096739
+6,PB_003_clip01,PB_003,Port de Bras,Vaganova Fourth Port de Bras,1,0.0,0.9666666666666668,Développé,False,0.19046934,0.015474046,0.79405665
+7,PB_003_clip01,PB_003,Port de Bras,Vaganova Fourth Port de Bras,1,0.5,1.4666666666666666,Développé,False,0.18925218,0.024304828,0.78644305
+8,PB_003_clip01,PB_003,Port de Bras,Vaganova Fourth Port de Bras,1,1.0,1.9666666666666663,Développé,False,0.20112213,0.04438555,0.7544923
+9,PB_003_clip01,PB_003,Port de Bras,Vaganova Fourth Port de Bras,1,1.5,2.466666666666667,Développé,False,0.24263866,0.059073284,0.698288
+10,PB_003_clip01,PB_003,Port de Bras,Vaganova Fourth Port de Bras,1,2.0,2.966666666666667,Développé,False,0.35068572,0.032936726,0.6163775
+11,PB_003_clip01,PB_003,Port de Bras,Vaganova Fourth Port de Bras,1,2.5,3.466666666666667,Développé,False,0.4599744,0.010458229,0.5295673
+12,PB_003_clip01,PB_003,Port de Bras,Vaganova Fourth Port de Bras,1,3.0,3.966666666666667,Développé,False,0.45352358,0.007485249,0.53899115
+13,PB_003_clip01,PB_003,Port de Bras,Vaganova Fourth Port de Bras,1,3.5,4.466666666666667,Développé,False,0.19025865,0.006247674,0.8034937
+14,PB_003_clip01,PB_003,Port de Bras,Vaganova Fourth Port de Bras,1,4.0,4.966666666666667,Développé,False,0.031908996,0.0022396604,0.9658513
+15,PB_003_clip01,PB_003,Port de Bras,Vaganova Fourth Port de Bras,1,4.5,5.466666666666667,Développé,False,0.01315882,0.003408753,0.9834325
+16,PB_003_clip01,PB_003,Port de Bras,Vaganova Fourth Port de Bras,1,5.0,5.966666666666667,Développé,False,0.013287103,0.012028351,0.97468454
+17,PB_003_clip01,PB_003,Port de Bras,Vaganova Fourth Port de Bras,1,5.5,6.466666666666667,Développé,False,0.0076009026,0.015876427,0.9765227
+18,PB_003_clip01,PB_003,Port de Bras,Vaganova Fourth Port de Bras,1,6.0,6.966666666666667,Développé,False,0.0075675347,0.041143063,0.9512894
+19,PB_003_clip01,PB_003,Port de Bras,Vaganova Fourth Port de Bras,1,6.5,7.466666666666667,Développé,False,0.019768111,0.05596844,0.9242635
+20,PB_003_clip01,PB_003,Port de Bras,Vaganova Fourth Port de Bras,1,7.0,7.966666666666667,Développé,False,0.17155555,0.042250358,0.78619415
+21,PB_003_clip01,PB_003,Port de Bras,Vaganova Fourth Port de Bras,1,7.5,8.466666666666667,Plié,False,0.75823593,0.020369368,0.22139472
+22,PB_003_clip01,PB_003,Port de Bras,Vaganova Fourth Port de Bras,1,8.0,8.966666666666667,Plié,False,0.96274513,0.007044064,0.030210825
+23,PB_003_clip01,PB_003,Port de Bras,Vaganova Fourth Port de Bras,1,8.5,9.466666666666669,Plié,False,0.9896881,0.001998242,0.008313731
+24,PB_003_clip01,PB_003,Port de Bras,Vaganova Fourth Port de Bras,1,9.0,9.966666666666669,Plié,False,0.99627423,0.0008720162,0.0028538262
+25,PB_003_clip01,PB_003,Port de Bras,Vaganova Fourth Port de Bras,1,9.5,10.466666666666669,Plié,False,0.9960078,0.0006948087,0.0032972882
+26,PB_003_clip01,PB_003,Port de Bras,Vaganova Fourth Port de Bras,1,10.0,10.966666666666669,Plié,False,0.99345183,0.00077633926,0.0057718535
+27,PB_003_clip01,PB_003,Port de Bras,Vaganova Fourth Port de Bras,1,10.5,11.466666666666669,Plié,False,0.99355906,0.0010309843,0.005409916
+28,PB_003_clip01,PB_003,Port de Bras,Vaganova Fourth Port de Bras,1,11.0,11.966666666666669,Plié,False,0.99429,0.0010473893,0.0046625524
+29,PB_003_clip01,PB_003,Port de Bras,Vaganova Fourth Port de Bras,1,11.5,12.466666666666669,Plié,False,0.9937517,0.00092760567,0.005320714
+30,PB_003_clip01,PB_003,Port de Bras,Vaganova Fourth Port de Bras,1,12.0,12.966666666666669,Plié,False,0.9890455,0.0010463686,0.009908132
+31,PB_003_clip01,PB_003,Port de Bras,Vaganova Fourth Port de Bras,1,12.5,13.466666666666669,Plié,False,0.88045055,0.0026824197,0.116867
+32,PB_003_clip01,PB_003,Port de Bras,Vaganova Fourth Port de Bras,1,13.0,13.966666666666669,Plié,False,0.5841141,0.005321935,0.410564
+33,PB_003_clip01,PB_003,Port de Bras,Vaganova Fourth Port de Bras,1,13.5,14.466666666666669,Plié,False,0.62661743,0.006361572,0.36702102
+34,PB_003_clip01,PB_003,Port de Bras,Vaganova Fourth Port de Bras,1,14.0,14.966666666666669,Développé,False,0.28025272,0.0069245733,0.7128227
+35,PB_003_clip01,PB_003,Port de Bras,Vaganova Fourth Port de Bras,1,14.5,15.466666666666669,Développé,False,0.04589661,0.0083329445,0.9457704
+36,PB_003_clip01,PB_003,Port de Bras,Vaganova Fourth Port de Bras,1,15.0,15.966666666666669,Développé,False,0.01690071,0.01445021,0.96864915
+37,PB_003_clip01,PB_003,Port de Bras,Vaganova Fourth Port de Bras,1,15.5,16.466666666666665,Développé,False,0.008189113,0.011886489,0.97992444
+38,PB_003_clip01,PB_003,Port de Bras,Vaganova Fourth Port de Bras,1,16.0,16.966666666666665,Développé,False,0.0073907543,0.013460662,0.9791486
+39,PB_003_clip01,PB_003,Port de Bras,Vaganova Fourth Port de Bras,1,16.5,17.466666666666665,Développé,False,0.008742749,0.015947517,0.9753097
+40,PB_003_clip01,PB_003,Port de Bras,Vaganova Fourth Port de Bras,1,17.0,17.966666666666665,Développé,False,0.008799013,0.015038894,0.9761621
+41,DV_003_clip01,DV_003,Développé,Devant,2,0.0,0.9666666666666668,Développé,True,0.1110223,0.00081433647,0.8881634
+42,DV_003_clip01,DV_003,Développé,Devant,2,0.5,1.4666666666666666,Développé,True,0.0022459724,0.00014126216,0.99761283

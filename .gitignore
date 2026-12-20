@@ -1,0 +1,35 @@
+# Video inputs and generated demo videos (excluded from the repository)
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.avi
+*.mkv
+*.webm
+*.m4v
+*.wmv
+/data/raw_videos/
+/data/cropped_videos_backup/
+/data/raw_keypoints_before_17/
+/data/processed_before_17/
+/results/visualization_previews/
+
+# Generated HTML demos; retain the template used by p4_4
+/results/ballet_demo_joint_angles_dropout.html
+/results/classification_ui_joint_angles_dropout.html
+/results/external_test/**/*.html
+
+# Unrelated earlier course exercises
+/scripts/ex2_mnist.py
+/scripts/p4_predict.py
+
+# Python/IDE caches and local virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+.vscode/
+Thumbs.db
+.DS_Store

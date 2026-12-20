@@ -1,0 +1,30 @@
+# Python 3.10 (ai_ml_final)
+# FFmpeg and FFprobe are external executables:
+# conda install -c conda-forge ffmpeg
+
+# Original Assignment 3 dependencies
+numpy<2
+scipy
+pandas
+pillow
+matplotlib
+pyyaml
+networkx
+mediapipe==0.10.21
+tensorflow==2.15.0
+opencv-python==4.11.0.86
+pytubefix==10.2.1
+tqdm==4.67.1
+protobuf==4.25.3
+imageio
+imageio-ffmpeg
+rich
+websockets
+yourdfpy
+viser
+
+# Timestamp-based video acquisition (Excel)
+openpyxl>=3.1.0
+
+# Classification (p3_train_mlp.py and p4_predict.py)
+torch

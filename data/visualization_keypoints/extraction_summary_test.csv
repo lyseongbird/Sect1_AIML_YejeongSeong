@@ -1,0 +1,4 @@
+﻿clip_id,split,main_class,subgroup,clip_path,fps,frames,width,height,pose_coverage_percent,visible_landmark_percent,data_path
+PL_004_clip01,test,Plié,Demi-Plié,data/cropped_videos/PL_004_clip01.mp4,30.0,119,720,1280,100.0,100.0,data/visualization_keypoints/PL_004_clip01_2d.npz
+PB_003_clip01,test,Port de Bras,Vaganova Fourth Port de Bras,data/cropped_videos/PB_003_clip01.mp4,30.0,545,720,1280,100.0,89.88601612454823,data/visualization_keypoints/PB_003_clip01_2d.npz
+DV_003_clip01,test,Développé,Devant,data/cropped_videos/DV_003_clip01.mp4,30.0,54,1080,1920,100.0,78.95622895622895,data/visualization_keypoints/DV_003_clip01_2d.npz

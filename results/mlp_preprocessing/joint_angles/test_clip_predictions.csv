@@ -1,0 +1,4 @@
+﻿clip_id,source_video_id,ground_truth,subgroup_ground_truth,predicted_class,correct,confidence,windows,probability_Plié,probability_Port de Bras,probability_Développé
+PL_004_clip01,PL_004,Plié,Demi-Plié,Plié,True,0.9001820683479309,6,0.9001820683479309,0.003727332688868046,0.09609054774045944
+PB_003_clip01,PB_003,Port de Bras,Vaganova Fourth Port de Bras,Développé,False,0.7955853343009949,35,0.19588258862495422,0.00853209849447012,0.7955853343009949
+DV_003_clip01,DV_003,Développé,Devant,Développé,True,0.9955175518989563,2,0.004125736188143492,0.0003567519597709179,0.9955175518989563

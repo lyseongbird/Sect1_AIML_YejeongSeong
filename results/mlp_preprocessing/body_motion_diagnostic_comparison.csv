@@ -1,0 +1,3 @@
+﻿variant,evaluation,test_window_accuracy,test_window_macro_f1,test_clip_accuracy,test_clip_macro_f1,test_clips
+body_motion,diagnostic_on_previously_inspected_test,0.9767441860465116,0.9285024154589371,1.0,1.0,3
+body_visibility,diagnostic_on_previously_inspected_test,0.627906976744186,0.43160725127938243,0.6666666666666666,0.5555555555555555,3

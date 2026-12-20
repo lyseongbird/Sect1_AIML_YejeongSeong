@@ -1,0 +1,5 @@
+﻿variant,best_epoch,val_window_accuracy,val_window_macro_f1,val_clip_accuracy,val_clip_macro_f1,val_clip_nll,val_clips,checkpoint
+target,26,0.9176470588235294,0.878566534914361,1.0,1.0,0.1646839476584102,3,checkpoints/target/best_mlp.pth
+refined,26,0.9529411764705882,0.9300667126754082,1.0,1.0,0.1568979713075356,3,checkpoints/refined/best_mlp.pth
+stabilized,16,0.9294117647058824,0.8932178932178932,1.0,1.0,0.1781254119980384,3,checkpoints/stabilized/best_mlp.pth
+joint_angles,23,0.8588235294117647,0.8267018006148441,1.0,1.0,0.14599271779900455,3,checkpoints/joint_angles/best_mlp.pth

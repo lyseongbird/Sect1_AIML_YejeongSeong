@@ -1,0 +1,17 @@
+{
+  "sequence_length": 30,
+  "stride": 15,
+  "fps": 30.0,
+  "seed": 42,
+  "features": "33 x xyz positions",
+  "split_unit": "source_video_id",
+  "known_creator_groups": [
+    [
+      "PL_009",
+      "PB_002"
+    ]
+  ],
+  "resampling": "linear",
+  "normalization": "none beyond existing height correction",
+  "variant": "stabilized"
+}

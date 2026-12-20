@@ -1,0 +1,18 @@
+﻿source_video_id,clip_id,main_class,subgroup,source_url,start_sec,end_sec,actual_end_sec,clip_path
+PL_001,PL_001_clip01,Pliés,Demi-Plié,https://youtube.com/shorts/TerwqdvIvI4,3.0,9.35,9.342667,data/cropped_videos/PL_001_clip01.mp4
+PL_002,PL_002_clip01,Pliés,Demi-Plié,https://youtube.com/shorts/-ecfNGOWAv4,0.0,4.5,4.5,data/cropped_videos/PL_002_clip01.mp4
+PL_004,PL_004_clip01,Pliés,Demi-Plié,https://youtube.com/shorts/VFpRFp87dZ0,16.25,20.25,20.25,data/cropped_videos/PL_004_clip01.mp4
+PL_008,PL_008_clip01,Pliés,Grand Plié (2nd position),https://youtube.com/shorts/MSuoMCTP-yk,17.75,20.25,20.25,data/cropped_videos/PL_008_clip01.mp4
+PL_009,PL_009_clip01,Pliés,Grand Plié,https://youtube.com/shorts/UxG7feKY7Dw,20.75,31.5,31.5,data/cropped_videos/PL_009_clip01.mp4
+PL_010,PL_010_clip01,Pliés,Grand Plié,https://youtube.com/shorts/Mz94TlokpKc,0.0,7.03,7.03,data/cropped_videos/PL_010_clip01.mp4
+PB_001,PB_001_clip01,Port de Bras,Basic / First Port de Bras,https://youtube.com/shorts/ndjZdHDtxNQ,0.0,19.97,19.966667,data/cropped_videos/PB_001_clip01.mp4
+PB_002,PB_002_clip01,Port de Bras,Vaganova Second Port de Bras,https://youtube.com/shorts/qxb29TTjif8,31.0,39.53,39.53,data/cropped_videos/PB_002_clip01.mp4
+PB_003,PB_003_clip01,Port de Bras,Vaganova Fourth Port de Bras,https://youtube.com/shorts/a42oYUUhF1Q,0.0,18.17,18.166667,data/cropped_videos/PB_003_clip01.mp4
+PB_004,PB_004_clip01,Port de Bras,Third Port de Bras,https://youtube.com/shorts/i9aTebTWQjs,0.0,18.57,18.55,data/cropped_videos/PB_004_clip01.mp4
+PB_005,PB_005_clip01,Port de Bras,Vaganova Fifth Port de Bras,https://youtube.com/shorts/ITVQ1qbc6yg,4.5,35.75,35.75,data/cropped_videos/PB_005_clip01.mp4
+DV_001,DV_001_clip01,Développés,Écarté devant,https://youtube.com/shorts/0_K8qVCu5sQ,9.5,15.6,15.598917,data/cropped_videos/DV_001_clip01.mp4
+DV_002,DV_002_clip01,Développés,À la seconde,https://youtube.com/shorts/-SKQnPsUO4U,11.75,21.25,21.25,data/cropped_videos/DV_002_clip01.mp4
+DV_003,DV_003_clip01,Développés,Devant,https://youtube.com/shorts/BR3iff1_VWM,4.5,6.3,6.3,data/cropped_videos/DV_003_clip01.mp4
+DV_004,DV_004_clip01,Développés,À la seconde (en pointe),https://youtube.com/shorts/uqvE3lSlmns,0.0,16.03,16.03,data/cropped_videos/DV_004_clip01.mp4
+DV_005,DV_005_clip01,Développés,Devant (en pointe),https://youtube.com/shorts/En4R0FKvB60,16.25,23.5,23.5,data/cropped_videos/DV_005_clip01.mp4
+DV_006,DV_006_clip01,Développés,À la seconde (en pointe),https://youtube.com/shorts/vhYNCaDptXw,0.0,19.87,19.866667,data/cropped_videos/DV_006_clip01.mp4

@@ -1,0 +1,11 @@
+{
+  "variant": "body_motion",
+  "best_epoch": 30,
+  "val_window_accuracy": 0.9058823529411765,
+  "val_window_macro_f1": 0.8623330074942978,
+  "val_clip_accuracy": 1.0,
+  "val_clip_macro_f1": 1.0,
+  "val_clip_nll": 0.18823039794946936,
+  "val_clips": 3,
+  "checkpoint": "checkpoints/body_motion/best_mlp.pth"
+}

@@ -1,0 +1,11 @@
+{
+  "variant": "joint_angles_dropout",
+  "best_epoch": 26,
+  "val_window_accuracy": 0.8823529411764706,
+  "val_window_macro_f1": 0.8456389452332657,
+  "val_clip_accuracy": 1.0,
+  "val_clip_macro_f1": 1.0,
+  "val_clip_nll": 0.13274299015872845,
+  "val_clips": 3,
+  "checkpoint": "checkpoints/joint_angles_dropout/best_mlp.pth"
+}

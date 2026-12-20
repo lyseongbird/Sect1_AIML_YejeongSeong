@@ -1,0 +1,14 @@
+{
+  "variant": "joint_angles_dropout",
+  "input_size": 3210,
+  "num_classes": 3,
+  "dropout": 0.2,
+  "hidden_layers": [
+    128,
+    64
+  ],
+  "seed": 42,
+  "epochs": 30,
+  "batch_size": 16,
+  "learning_rate": 0.001
+}

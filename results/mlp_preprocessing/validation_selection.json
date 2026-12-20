@@ -1,0 +1,11 @@
+{
+  "variant": "refined",
+  "best_epoch": 26,
+  "val_window_accuracy": 0.9529411764705882,
+  "val_window_macro_f1": 0.9300667126754082,
+  "val_clip_accuracy": 1.0,
+  "val_clip_macro_f1": 1.0,
+  "val_clip_nll": 0.1568979713075356,
+  "val_clips": 3,
+  "checkpoint": "checkpoints/refined/best_mlp.pth"
+}

@@ -1,0 +1,18 @@
+﻿clip_id,source_video_id,main_class,subgroup,split,source_url,clip_path,source_fps,resampled_frames,windows
+PL_001_clip01,PL_001,Plié,Demi-Plié,train,https://youtube.com/shorts/TerwqdvIvI4,data/cropped_videos/PL_001_clip01.mp4,29.97002997002997,190,11
+PL_002_clip01,PL_002,Plié,Demi-Plié,train,https://youtube.com/shorts/-ecfNGOWAv4,data/cropped_videos/PL_002_clip01.mp4,30.0,135,8
+PL_004_clip01,PL_004,Plié,Demi-Plié,test,https://youtube.com/shorts/VFpRFp87dZ0,data/cropped_videos/PL_004_clip01.mp4,30.0,119,6
+PL_008_clip01,PL_008,Plié,Grand Plié (2nd position),train,https://youtube.com/shorts/MSuoMCTP-yk,data/cropped_videos/PL_008_clip01.mp4,30.0,74,3
+PL_009_clip01,PL_009,Plié,Grand Plié,train,https://youtube.com/shorts/UxG7feKY7Dw,data/cropped_videos/PL_009_clip01.mp4,30.0,322,20
+PL_010_clip01,PL_010,Plié,Grand Plié,val,https://youtube.com/shorts/Mz94TlokpKc,data/cropped_videos/PL_010_clip01.mp4,30.0,211,13
+PB_001_clip01,PB_001,Port de Bras,Basic / First Port de Bras,train,https://youtube.com/shorts/ndjZdHDtxNQ,data/cropped_videos/PB_001_clip01.mp4,30.0,599,38
+PB_002_clip01,PB_002,Port de Bras,Vaganova Second Port de Bras,train,https://youtube.com/shorts/qxb29TTjif8,data/cropped_videos/PB_002_clip01.mp4,30.0,256,16
+PB_003_clip01,PB_003,Port de Bras,Vaganova Fourth Port de Bras,test,https://youtube.com/shorts/a42oYUUhF1Q,data/cropped_videos/PB_003_clip01.mp4,30.0,545,35
+PB_004_clip01,PB_004,Port de Bras,Third Port de Bras,train,https://youtube.com/shorts/i9aTebTWQjs,data/cropped_videos/PB_004_clip01.mp4,60.0,557,36
+PB_005_clip01,PB_005,Port de Bras,Vaganova Fifth Port de Bras,val,https://youtube.com/shorts/ITVQ1qbc6yg,data/cropped_videos/PB_005_clip01.mp4,30.0,938,61
+DV_001_clip01,DV_001,Développé,Écarté devant,val,https://youtube.com/shorts/0_K8qVCu5sQ,data/cropped_videos/DV_001_clip01.mp4,23.976023976023978,182,11
+DV_002_clip01,DV_002,Développé,À la seconde,train,https://youtube.com/shorts/-SKQnPsUO4U,data/cropped_videos/DV_002_clip01.mp4,30.0,284,17
+DV_003_clip01,DV_003,Développé,Devant,test,https://youtube.com/shorts/BR3iff1_VWM,data/cropped_videos/DV_003_clip01.mp4,30.0,54,2
+DV_004_clip01,DV_004,Développé,À la seconde (en pointe),train,https://youtube.com/shorts/uqvE3lSlmns,data/cropped_videos/DV_004_clip01.mp4,30.0,481,31
+DV_005_clip01,DV_005,Développé,Devant (en pointe),train,https://youtube.com/shorts/En4R0FKvB60,data/cropped_videos/DV_005_clip01.mp4,30.0,217,13
+DV_006_clip01,DV_006,Développé,À la seconde (en pointe),train,https://youtube.com/shorts/vhYNCaDptXw,data/cropped_videos/DV_006_clip01.mp4,30.0,596,38

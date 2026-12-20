@@ -1,0 +1,11 @@
+{
+  "variant": "body_visibility",
+  "best_epoch": 30,
+  "val_window_accuracy": 0.8941176470588236,
+  "val_window_macro_f1": 0.8571726376604425,
+  "val_clip_accuracy": 1.0,
+  "val_clip_macro_f1": 1.0,
+  "val_clip_nll": 0.20395520926432112,
+  "val_clips": 3,
+  "checkpoint": "checkpoints/body_visibility/best_mlp.pth"
+}

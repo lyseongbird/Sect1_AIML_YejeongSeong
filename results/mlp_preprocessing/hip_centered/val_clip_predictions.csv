@@ -1,0 +1,4 @@
+﻿clip_id,source_video_id,ground_truth,subgroup_ground_truth,predicted_class,correct,confidence,windows,probability_Plié,probability_Port de Bras,probability_Développé
+PL_010_clip01,PL_010,Plié,Grand Plié,Plié,True,0.613076388835907,13,0.613076388835907,0.383503258228302,0.0034203582908958197
+PB_005_clip01,PB_005,Port de Bras,Vaganova Fifth Port de Bras,Port de Bras,True,0.8493325114250183,61,0.03130848705768585,0.8493325114250183,0.11935899406671524
+DV_001_clip01,DV_001,Développé,Écarté devant,Développé,True,0.8424940705299377,11,0.033421050757169724,0.12408480048179626,0.8424940705299377

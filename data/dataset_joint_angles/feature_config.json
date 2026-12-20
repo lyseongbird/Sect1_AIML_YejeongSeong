@@ -1,0 +1,61 @@
+{
+  "parent_variant": "refined",
+  "coordinate_features": 99,
+  "angle_features": [
+    "left_knee",
+    "right_knee",
+    "left_hip",
+    "right_hip",
+    "left_shoulder",
+    "right_shoulder",
+    "left_elbow",
+    "right_elbow"
+  ],
+  "angle_triplets": {
+    "left_knee": [
+      23,
+      25,
+      27
+    ],
+    "right_knee": [
+      24,
+      26,
+      28
+    ],
+    "left_hip": [
+      11,
+      23,
+      25
+    ],
+    "right_hip": [
+      12,
+      24,
+      26
+    ],
+    "left_shoulder": [
+      23,
+      11,
+      13
+    ],
+    "right_shoulder": [
+      24,
+      12,
+      14
+    ],
+    "left_elbow": [
+      11,
+      13,
+      15
+    ],
+    "right_elbow": [
+      12,
+      14,
+      16
+    ]
+  },
+  "angle_encoding": "unsigned radians divided by pi",
+  "frames": 30,
+  "features_per_frame": 107,
+  "input_size": 3210,
+  "seed": 42
+}

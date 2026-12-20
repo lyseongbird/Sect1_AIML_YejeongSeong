@@ -1,0 +1,11 @@
+{
+  "variant": "hip_centered",
+  "best_epoch": 18,
+  "val_window_accuracy": 0.8823529411764706,
+  "val_window_macro_f1": 0.8217161260639522,
+  "val_clip_accuracy": 1.0,
+  "val_clip_macro_f1": 1.0,
+  "val_clip_nll": 0.2746529698216285,
+  "val_clips": 3,
+  "checkpoint": "checkpoints/hip_centered/best_mlp.pth"
+}

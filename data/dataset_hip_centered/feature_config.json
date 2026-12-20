@@ -1,0 +1,22 @@
+{
+  "parent_variant": "refined",
+  "variant": "hip_centered",
+  "frames": 30,
+  "features_per_frame": 99,
+  "pelvis_center": "per-frame midpoint of landmarks 23 and 24",
+  "scale": "none",
+  "shoulder_landmarks": [
+    11,
+    12
+  ],
+  "hip_landmarks": [
+    23,
+    24
+  ],
+  "orientation_alignment": false,
+  "preserves_world_translation": false,
+  "joint_angles": false,
+  "dropout": false,
+  "seed": 42,
+  "evaluation_note": "Original test data has been inspected; further test comparisons are diagnostic only."
+}
